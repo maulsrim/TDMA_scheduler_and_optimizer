@@ -1,0 +1,25 @@
+# Python environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# EMANE installation package and extracted installer
+emane-*.tar.gz
+emane-*-release-*/
+
+# Temporary backup
+outputs/*backup*
